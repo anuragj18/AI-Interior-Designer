@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VIBRANIUM — AI Interior Designer</title>
+<script>(function(){var t=null;try{t=localStorage.getItem("theme");}catch(e){}
+if(t!=="dark"&&t!=="light"){t="dark";}
+document.documentElement.setAttribute("data-theme",t);})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<div class="vibranium-shell">
+  <header class="topbar">
+    <a class="brand-mark" href="index.html">
+      <span class="brand-star" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">VIBRANIUM</span>
+        <span class="brand-sub">AI Interior Studio</span>
+      </span>
+    </a>
+
+    <nav class="topnav" aria-label="Primary navigation">
+      <a class="nav-link active" href="index.html">Studio</a>
+      <a class="nav-link" href="collections.html">Collections</a>
+      <a class="nav-link" href="spaces.html">Spaces</a>
+      <a class="nav-link" href="services.html">Services</a>
+    </nav>
+
+    <div class="top-actions">
+      <button class="theme-btn" id="theme" type="button" aria-label="Switch to light mode" title="Switch theme">
+        <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg>
+        <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="cta-pill" id="contactBtn" type="button">
+        <span>Contact Us</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="shell-body">
+    <!-- Full-Bleed Architectural Hero Showcase -->
+    <section class="hero-stage" aria-label="Studio showcase">
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 1200 380" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="wallPanel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#35261c"/>
+              <stop offset="55%" stop-color="#251a14"/>
+              <stop offset="100%" stop-color="#17110d"/>
+            </linearGradient>
+            <linearGradient id="windowSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#141b26"/>
+              <stop offset="52%" stop-color="#282124"/>
+              <stop offset="100%" stop-color="#53392a"/>
+            </linearGradient>
+            <radialGradient id="lampGlow" cx="50%" cy="22%" r="55%">
+              <stop offset="0%" stop-color="#ffdcb2" stop-opacity="0.62"/>
+              <stop offset="45%" stop-color="#c97d49" stop-opacity="0.20"/>
+              <stop offset="100%" stop-color="#c97d49" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="chairShell" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#cda386"/>
+              <stop offset="45%" stop-color="#9c603a"/>
+              <stop offset="100%" stop-color="#572e16"/>
+            </linearGradient>
+            <linearGradient id="chairCushion" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#e3cfbc"/>
+              <stop offset="100%" stop-color="#9e8570"/>
+            </linearGradient>
+            <linearGradient id="floorWarm" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#1e1611"/>
+              <stop offset="55%" stop-color="#48362b"/>
+              <stop offset="100%" stop-color="#231a14"/>
+            </linearGradient>
+          </defs>
+          <!-- Architectural timber wall panels -->
+          <rect x="0" y="0" width="660" height="305" fill="url(#wallPanel)"/>
+          <g stroke="#ffffff10" stroke-width="1">
+            <line x1="220" y1="0" x2="220" y2="305"/>
+            <line x1="410" y1="0" x2="410" y2="305"/>
+            <line x1="540" y1="0" x2="540" y2="305"/>
+          </g>
+          <!-- Panoramic evening window -->
+          <rect x="660" y="0" width="540" height="305" fill="url(#windowSky)"/>
+          <rect x="660" y="0" width="7" height="305" fill="#140f0c"/>
+          <rect x="920" y="0" width="5" height="305" fill="#140f0c" opacity="0.7"/>
+          <!-- Distant skyline silhouette -->
+          <path d="M667 302V225h28v-32h22v48h20v-60h26v42h30v-70h34v84h22v-40h28v56h26v-74h34v36h28v-54h36v116H667z" fill="#121116" opacity="0.72"/>
+          <g fill="#f5c38a" opacity="0.6">
+            <rect x="738" y="205" width="3" height="3"/><rect x="748" y="214" width="2" height="2"/>
+            <rect x="812" y="172" width="3" height="4"/><rect x="822" y="184" width="2" height="3"/>
+            <rect x="968" y="192" width="3" height="3"/><rect x="1032" y="182" width="3" height="3"/>
+          </g>
+          <!-- Warm floor plane -->
+          <polygon points="0,305 1200,305 1200,380 0,380" fill="url(#floorWarm)"/>
+          <ellipse cx="835" cy="340" rx="185" ry="26" fill="#0d0907" opacity="0.6"/>
+          <!-- Slim minimalist architectural floor lamp -->
+          <circle cx="995" cy="115" r="165" fill="url(#lampGlow)"/>
+          <rect x="994" y="92" width="3" height="238" fill="#cca26e"/>
+          <rect x="920" y="88" width="112" height="4" rx="2" fill="#f9e6cb"/>
+          <ellipse cx="995" cy="330" rx="26" ry="4" fill="#8b6944"/>
+          <!-- Sculpted modern lounge armchair -->
+          <path d="M726 244c0-46 36-70 96-70 62 0 102 24 102 70v82c0 12-9 18-20 18H746c-11 0-20-6-20-18v-82z" fill="url(#chairShell)"/>
+          <path d="M736 248c0-33 27-53 78-53 50 0 78 20 78 53v34H736v-34z" fill="url(#chairCushion)"/>
+          <rect x="734" y="270" width="152" height="46" rx="15" fill="#cfb7a0"/>
+          <path d="M734 298h152v28c0 9-7 16-16 16H750c-9 0-16-7-16-16v-28z" fill="#77482a" opacity="0.9"/>
+        </svg>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-cutout" role="group" aria-label="Space focus presets">
+        <button class="space-chip active" type="button" data-preset="living">Living</button>
+        <button class="space-chip" type="button" data-preset="bedroom">Bedroom</button>
+        <button class="space-chip" type="button" data-preset="workspace">Workspace</button>
+      </div>
+
+      <div class="hero-copy">
+        <div class="hero-eyebrow" id="heroTag">✦ Architectural Layout Studio</div>
+        <h1 id="heroTitle">Spaces Designed for Modern Living</h1>
+        <p id="heroDesc">Crafted with exact geometry, verified against hard architectural rules, and turned into eight technical sheets plus an interactive 3D model.</p>
+        <div class="hero-cta-row">
+          <a class="hero-btn" href="#studio" id="heroStart">Start Designing</a>
+          <a class="hero-btn-ghost" href="collections.html">Explore Collections</a>
+        </div>
+      </div>
+
+      <div class="hero-live-pill" id="heroLivePill">
+        <span class="hero-live-dot" aria-hidden="true"></span>
+        <span>20 &times; 15 m &middot; 2 Bed &middot; 2 Bath</span>
+      </div>
+    </section>
+
+    <!-- 3-Card Bento Row -->
+    <section class="bento-row" aria-label="Studio highlights">
+      <a class="bento-card bento-featured" href="#studio" id="featuredQuick">
+        <div class="bento-art" aria-hidden="true">
+          <svg viewBox="0 0 210 150" fill="none" style="width:100%;height:auto">
+            <ellipse cx="105" cy="134" rx="74" ry="11" fill="#0d0907" opacity="0.55"/>
+            <path d="M40 76c0-26 24-40 65-40 41 0 65 14 65 40v42c0 8-6 14-14 14H54c-8 0-14-6-14-14V76z" fill="#8a4b26"/>
+            <path d="M52 78c0-18 18-28 53-28 35 0 53 10 53 28v24H52V78z" fill="#b86c3e"/>
+            <rect x="52" y="92" width="106" height="28" rx="10" fill="#a25a30"/>
+            <path d="M40 78c0 12 12 20 22 20v34H46c-4 0-6-4-6-9V78z" fill="#733c1c"/>
+            <path d="M170 78c0 12-12 20-22 20v34h16c4 0 6-4 6-9V78z" fill="#733c1c"/>
+          </svg>
+        </div>
+        <div class="bento-right">
+          <span class="bento-pill">Featured</span>
+          <div>
+            <h3>Signature Floor Plans</h3>
+            <p>Rank candidate homes by circulation, daylight &amp; room adjacency.</p>
+          </div>
+          <span class="bento-link">Open Studio &rarr;</span>
+        </div>
+      </a>
+
+      <a class="bento-card" href="services.html">
+        <div class="bento-top">
+          <div>
+            <h3>Refined Forms</h3>
+            <p>Hard rules H1&ndash;H9 &amp; 8 technical sheets</p>
+          </div>
+          <span class="circle-arrow" aria-hidden="true">&#8599;</span>
+        </div>
+        <svg viewBox="0 0 280 96" fill="none" aria-hidden="true" style="width:100%;height:auto;margin-top:8px">
+          <rect x="6" y="10" width="268" height="78" rx="12" fill="var(--surface-2)" stroke="var(--line)"/>
+          <g stroke="var(--wall)" stroke-width="1.8" opacity="0.82">
+            <rect x="28" y="22" width="76" height="54" rx="3" fill="var(--peach)" opacity="0.65"/>
+            <rect x="104" y="22" width="54" height="54" rx="3" fill="var(--sand)" opacity="0.65"/>
+            <rect x="158" y="22" width="94" height="28" rx="3" fill="var(--sky)" opacity="0.65"/>
+            <rect x="158" y="50" width="94" height="26" rx="3" fill="var(--mint)" opacity="0.65"/>
+          </g>
+          <path d="M104 42v14M158 32v10M158 58v10" stroke="var(--brand)" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </a>
+
+      <div class="bento-card">
+        <div class="bento-top">
+          <div>
+            <h3>Closer Look</h3>
+            <p>Inspect spatial clearances &amp; 3D openings</p>
+          </div>
+          <a class="circle-arrow" href="spaces.html" aria-label="Open Spaces inspector">&#8599;</a>
+        </div>
+        <div class="hotspot-stage">
+          <svg viewBox="0 0 280 118" fill="none" style="width:100%;height:100%;display:block" aria-hidden="true">
+            <rect width="280" height="118" fill="#211812"/>
+            <rect x="16" y="14" width="60" height="90" rx="6" fill="#2d2119"/>
+            <ellipse cx="176" cy="100" rx="64" ry="10" fill="#0d0907" opacity="0.5"/>
+            <rect x="92" y="60" width="44" height="32" rx="8" fill="#5e412e"/>
+            <path d="M142 56c0-18 18-26 42-26s42 8 42 26v30c0 6-5 10-10 10h-64c-5 0-10-4-10-10V56z" fill="#8f5d3e"/>
+            <rect x="152" y="58" width="64" height="20" rx="8" fill="#b48362"/>
+          </svg>
+          <button class="hotspot-dot is-active" type="button" style="left:36%;top:58%" data-tip="Furniture clearance checked against door swings" aria-label="Furniture clearance hotspot"></button>
+          <button class="hotspot-dot" type="button" style="left:65%;top:42%" data-tip="Daylight window feasibility verified (Rule H7)" aria-label="Daylight hotspot"></button>
+          <button class="hotspot-dot" type="button" style="left:48%;top:78%" data-tip="3D model with cut-away walls &amp; lights" aria-label="3D view hotspot"></button>
+          <div class="hotspot-tip" id="hotspotTip">Furniture clearance checked against door swings</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" id="studio">
+      <div>
+        <h2>Design Studio</h2>
+        <span>Configure your brief, inspect ranked floor plans, switch across 8 technical sheets, and orbit in 3D</span>
+      </div>
+      <div class="studio-metrics" id="studioMetrics">
+        <span class="metric-chip">Plot <b id="mPlot">300 m&sup2;</b></span>
+        <span class="metric-chip">Buildable <b id="mBuild">160 m&sup2;</b></span>
+        <span class="metric-chip">Program <b id="mProg">2 Bed &middot; 2 Bath</b></span>
+      </div>
+    </div>
+
+    <div class="layout">
+      <aside class="side"><form class="panel brief" onsubmit="return false">
+        <div class="scroll">
+          <div class="brief-head">
+            <div>
+              <h2>Project brief</h2>
+              <p class="sub">Describe the plot and what the home needs.</p>
+            </div>
+            <button class="icon-btn" id="resetBrief" type="button" title="Reset brief to defaults" aria-label="Reset brief to defaults">&#8634;</button>
+          </div>
+          <svg id="plotprev" viewBox="0 0 296 176" role="img" aria-label="Plot preview"></svg>
+          <fieldset>
+            <legend>Plot</legend>
+            <div class="row">
+              <div class="field"><label for="pw">Width</label><div class="unit"><input id="pw" type="number" value="20" min="6" max="60" step="0.5"><span>m</span></div></div>
+              <div class="field"><label for="pd">Depth</label><div class="unit"><input id="pd" type="number" value="15" min="6" max="60" step="0.5"><span>m</span></div></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Rooms</legend>
+            <div class="row">
+              <div class="field"><label for="bed">Bedrooms</label><select id="bed" data-seg><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+              <div class="field"><label for="bath">Bathrooms</label><select id="bath" data-seg><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Budget</legend>
+            <div class="range-head"><label for="bud" style="margin:0">Level vs. baseline</label><b><span id="budv">1.00</span>&times;</b></div>
+            <input id="bud" type="range" min="0.7" max="1.5" step="0.05" value="1.0">
+            <div class="range-ends"><span>Lean</span><span>Generous</span></div>
+            <div style="height:10px"></div>
+          </fieldset>
+          <fieldset>
+            <legend>Preferences</legend>
+            <label class="chk"><input type="checkbox" class="pref" value="ensuite_master" checked><span>En-suite master<small>Bathroom opens off the main bedroom</small></span></label>
+            <label class="chk"><input type="checkbox" class="pref" value="open_kitchen" checked><span>Open kitchen<small>Wide opening into the living room</small></span></label>
+            <label class="chk"><input type="checkbox" class="pref" value="living_front" checked><span>Living room at the front<small>On the street side</small></span></label>
+          </fieldset>
+          <details>
+            <summary>Advanced</summary>
+            <div class="row">
+              <div class="field"><label for="n">Layouts to try</label><select id="n"><option>100</option><option selected>200</option><option>300</option><option>400</option></select></div>
+              <div class="field"><label for="seed">Random seed</label><div class="seed-wrap"><input id="seed" type="number" value="7"><button class="icon-btn" id="shuffleSeed" type="button" title="Randomize seed" aria-label="Randomize seed">&#9860;</button></div></div>
+            </div>
+          </details>
+        </div>
+        <div class="actions">
+          <button class="primary" id="go" type="button"><span class="spin"></span><span id="gotxt">Generate layouts</span></button>
+          <div id="status" role="status" aria-live="polite"></div>
+        </div>
+      </form></aside>
+
+      <main>
+        <div id="results" style="display:none">
+          <div class="head"><h2>Ranked layouts</h2><span id="count"></span></div>
+          <div class="cards" id="cards"></div>
+        </div>
+        <div id="detail" style="display:none">
+          <div class="out-summary" id="outSummary"></div>
+          <div class="panel work">
+            <div class="toolbar"><div class="tabs" id="tabs" role="tablist"></div><div class="dl" id="dl"></div></div>
+            <div id="view">
+              <div id="capbar">
+                <div id="cap"></div>
+                <div class="cap-actions">
+                  <button type="button" class="view-toggle active" id="toggleVec" style="display:none">Interactive Plan</button>
+                  <button type="button" class="view-toggle" id="toggleDims" style="display:none">Dimensions</button>
+                  <button type="button" class="view-toggle active" id="toggleBlueprint" style="display:none">Dark Blueprint</button>
+                  <a id="full" target="_blank" rel="noopener">Open full size</a>
+                </div>
+              </div>
+              <div id="planvec"></div>
+              <img id="sheetimg" alt="Selected drawing sheet">
+              <div id="three"></div>
+              <div id="tools">
+                <label><input type="checkbox" id="tFur" checked> Furniture</label>
+                <label><input type="checkbox" id="tLab" checked> Labels</label>
+                <label><input type="checkbox" id="tLit"> Lights</label>
+                <label><input type="checkbox" id="tCut"> Cut-away walls</label>
+                <button type="button" class="tool-btn" id="resetCam">Reset view</button>
+              </div>
+            </div>
+            <div class="sheet-meta" id="sheetMeta"></div>
+            <div id="info"></div>
+          </div>
+          <div class="room-chips" id="roomsGrid"></div>
+          <div class="panel scores"><h3>How this layout scores</h3><div class="meters" id="meters"></div></div>
+        </div>
+        <div id="empty" class="panel">
+          <div>
+            <h2>Design a home from a plot and a brief</h2>
+            <p class="lead">The studio evaluates hundreds of room arrangements, rejects any that violate hard rules H1&ndash;H9, and ranks the finest options.</p>
+            <ol>
+              <li><span>Enter the plot size, rooms and budget.</span></li>
+              <li><span>Select <b>Generate layouts</b>.</span></li>
+              <li><span>Pick a layout to open its technical sheets and 3D model.</span></li>
+            </ol>
+            <p class="msg" id="emptymsg"></p>
+          </div>
+          <svg viewBox="0 0 480 340" fill="none" aria-hidden="true">
+            <rect x="20" y="14" width="440" height="296" rx="10" style="fill:var(--surface-2);stroke:var(--line-2)"/>
+            <g style="stroke:var(--wall)" stroke-width="2.5" stroke-linejoin="round">
+              <rect x="40" y="30" width="130" height="80" style="fill:var(--peach)"/><rect x="40" y="110" width="130" height="180" style="fill:var(--sand)"/>
+              <path d="M170 30h90v90h60v60H170z" style="fill:var(--fog)"/><rect x="260" y="30" width="180" height="90" style="fill:var(--sky)"/>
+              <rect x="170" y="180" width="150" height="110" style="fill:var(--sky)"/><rect x="320" y="120" width="120" height="85" style="fill:var(--mint)"/><rect x="320" y="205" width="120" height="85" style="fill:var(--mint)"/>
+            </g>
+            <rect x="40" y="30" width="400" height="260" style="stroke:var(--wall)" stroke-width="6" stroke-linejoin="round"/>
+            <g style="stroke:var(--surface-2)" stroke-width="7"><path d="M170 55v22M200 180h24M170 138v-18M62 290h28"/></g>
+            <g style="stroke:var(--brand)" stroke-width="5" stroke-linecap="round"><path d="M70 30h50M300 30h90M440 60v34M210 290h70M360 290h50M40 170v50"/></g>
+            <g font-family="system-ui,sans-serif" font-size="13" style="fill:var(--ink)" text-anchor="middle">
+              <text x="105" y="66" font-weight="600">Kitchen</text><text x="105" y="200" font-weight="600">Living</text>
+              <text x="215" y="108" font-weight="600">Hall</text><text x="350" y="80" font-weight="600">Bedroom 2</text>
+              <text x="245" y="240" font-weight="600">Master bed</text><text x="380" y="168" font-weight="600">Bath 2</text><text x="380" y="252" font-weight="600">Bath 1</text>
+            </g>
+            <path d="M76 330v-28" stroke="var(--brass)" stroke-width="2.5"/><path d="M69 310l7-9 7 9" stroke="var(--brass)" stroke-width="2.5" fill="none"/>
+            <text x="90" y="328" font-family="system-ui,sans-serif" font-size="11" fill="var(--brass)" font-weight="700">Entry</text>
+          </svg>
+        </div>
+      </main>
+    </div>
+
+    <div class="notice"><div>
+      <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="7" stroke="currentColor" stroke-width="1.5"/><path d="M8 7v4M8 4.8v.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Concept design only. HVAC, plumbing, electrical and fire sheets are indicative and must be reviewed by qualified professionals; nothing here certifies code compliance.</span>
+    </div></div>
+  </div>
+
+  <footer class="shell-footer">
+    <span>&starf; VIBRANIUM Architectural Studio &middot; Constraint-Verified Floor Plan Engine</span>
+    <span><a href="collections.html">Collections</a> &middot; <a href="spaces.html">Spaces</a> &middot; <a href="services.html">Services</a></span>
+  </footer>
+</div>
+
+<!-- Studio Contact & Info Modal -->
+<div class="modal-backdrop" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="modalTitle">VIBRANIUM Architectural Studio</h3>
+      <button class="modal-close" id="closeContact" type="button" aria-label="Close dialog">&times;</button>
+    </div>
+    <p>Generate constraint-verified residential floor plans, coordinated discipline sheets (Furniture, Lighting, RCP, Electrical, HVAC, Plumbing, Fire Safety, CCTV), and interactive 3D models directly from a plot brief.</p>
+    <p>All outputs are conceptual design assistance. Please consult licensed architects and engineers for structural, MEP, and local building code sign-off.</p>
+    <div class="modal-footer">
+      <a class="hero-btn-ghost" href="services.html" style="color:var(--ink);border-color:var(--line-2);background:var(--surface-2)">Technical Docs</a>
+      <a class="cta-pill" href="#studio" onclick="document.getElementById('contactModal').classList.remove('open')">Open Studio</a>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/OrbitControls.js"></script>
+<script src="scene_builder.js"></script>
+<script src="theme.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
